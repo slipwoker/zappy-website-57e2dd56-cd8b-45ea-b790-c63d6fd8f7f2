@@ -1,0 +1,55 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+ליווי אישי לשיפור ביצועים מנטליים מבוסס מדעי המוח. עומר שריר מוביל יזמים ומנהלים מעומס קוגניטיבי לביצועי שיא — ללא שחיקה. הצטרף עכשיו.
+
+### שיטה
+https://example.com/method
+שיטת VIKING CODE משלבת נוירופלסטיות, ויסות קורטיזול ודיכוי סלקטיבי לתוכנית ליווי מדויקת. גלה כיצד מדע המוח הופך לכלי ביצועים אמיתי עבורך.
+
+### מצטיינים
+https://example.com/high-achiever
+אתה יזם, מנהל או אדם הישגי שמרגיש שהמוח עובד נגדך? דף זה נבנה עבורך. גלה כיצד תוכנית ליווי לאנשים הישגיים הופכת עומס לדלק לצמיחה.
+
+### מקור וחזון
+https://example.com/origin-vision
+מדוע ויקינגים? מהי החזון שמאחורי המותג? עומר שריר חושף את הפילוסופיה שמחברת ניווט עתיק לנוירולוגיה מודרנית — ומה זה אומר עבור הדרך שלך.
+
+### מעבדת ידע
+https://example.com/knowledge-lab
+מאמרים, מחקרים וכלים מעשיים בתחום מדעי המוח, קואוצ&#39;ינג ופיתוח אישי. מעבדת הידע של VIKING CODE היא הבסיס המדעי שהופך תובנות לביצועים אמיתיים.
+
+### פורטל אבחון
+https://example.com/diagnostic-portal
+פורטל האבחון של VIKING CODE מזהה את נקודות החיכוך הנוירולוגי שלך ומתאים תוכנית ליווי אישית לשיפור ביצועים מנטליים. קח את הצעד הראשון לניווט מדויק.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
